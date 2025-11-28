@@ -1,0 +1,6032 @@
+fileFormatVersion: 2
+guid: ad055e89557a7ab428bba48ca7d815b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6979425717188205746
+    second: sprit sheet naruto_0
+  - first:
+      213: -8375840633163508925
+    second: sprit sheet naruto_1
+  - first:
+      213: -6048228639031437090
+    second: sprit sheet naruto_2
+  - first:
+      213: -8687033315874462735
+    second: sprit sheet naruto_3
+  - first:
+      213: -3647121423486395668
+    second: sprit sheet naruto_4
+  - first:
+      213: -3715125769117592178
+    second: sprit sheet naruto_5
+  - first:
+      213: 4250044312687210036
+    second: sprit sheet naruto_6
+  - first:
+      213: 7559899984264740733
+    second: sprit sheet naruto_7
+  - first:
+      213: 320270820884422394
+    second: sprit sheet naruto_8
+  - first:
+      213: -7574688853237538357
+    second: sprit sheet naruto_9
+  - first:
+      213: 3205579766012537731
+    second: sprit sheet naruto_10
+  - first:
+      213: -5106713090712484913
+    second: sprit sheet naruto_11
+  - first:
+      213: 2945625489286741573
+    second: sprit sheet naruto_12
+  - first:
+      213: 2719595997291427927
+    second: sprit sheet naruto_13
+  - first:
+      213: 268024754359862071
+    second: sprit sheet naruto_14
+  - first:
+      213: -1090491908883864733
+    second: sprit sheet naruto_15
+  - first:
+      213: -5274023219350589640
+    second: sprit sheet naruto_16
+  - first:
+      213: 3111918993990921805
+    second: sprit sheet naruto_17
+  - first:
+      213: 2004712435380120708
+    second: sprit sheet naruto_18
+  - first:
+      213: 972653306604651910
+    second: sprit sheet naruto_19
+  - first:
+      213: 5050598590528635217
+    second: sprit sheet naruto_20
+  - first:
+      213: 4980332123673912679
+    second: sprit sheet naruto_21
+  - first:
+      213: -2344499239261270268
+    second: sprit sheet naruto_22
+  - first:
+      213: 3187664506225229613
+    second: sprit sheet naruto_23
+  - first:
+      213: 2561759200777774674
+    second: sprit sheet naruto_24
+  - first:
+      213: 8194784030616264630
+    second: sprit sheet naruto_25
+  - first:
+      213: 5446662519825971738
+    second: sprit sheet naruto_26
+  - first:
+      213: 4853421238873406858
+    second: sprit sheet naruto_27
+  - first:
+      213: 5172595468769094795
+    second: sprit sheet naruto_28
+  - first:
+      213: -6465407741295874386
+    second: sprit sheet naruto_29
+  - first:
+      213: 1879293431639158388
+    second: sprit sheet naruto_30
+  - first:
+      213: -3811393340181017130
+    second: sprit sheet naruto_31
+  - first:
+      213: 6678151871115030406
+    second: sprit sheet naruto_32
+  - first:
+      213: 2748297083353050701
+    second: sprit sheet naruto_33
+  - first:
+      213: 6303687966325180230
+    second: sprit sheet naruto_34
+  - first:
+      213: 1977384903085541275
+    second: sprit sheet naruto_35
+  - first:
+      213: 7837417168714084696
+    second: sprit sheet naruto_36
+  - first:
+      213: -1728793950676875717
+    second: sprit sheet naruto_37
+  - first:
+      213: -84194190286382828
+    second: sprit sheet naruto_38
+  - first:
+      213: 7452345041464627625
+    second: sprit sheet naruto_39
+  - first:
+      213: -6835741835659861991
+    second: sprit sheet naruto_40
+  - first:
+      213: -1069262815802387250
+    second: sprit sheet naruto_41
+  - first:
+      213: 6459262437484062463
+    second: sprit sheet naruto_42
+  - first:
+      213: -985119143358893110
+    second: sprit sheet naruto_43
+  - first:
+      213: 3544552775024107804
+    second: sprit sheet naruto_44
+  - first:
+      213: 2365944018155208073
+    second: sprit sheet naruto_45
+  - first:
+      213: 4661525819613598435
+    second: sprit sheet naruto_46
+  - first:
+      213: -2799609695524819797
+    second: sprit sheet naruto_47
+  - first:
+      213: 9009651649225934547
+    second: sprit sheet naruto_48
+  - first:
+      213: -3668979064303735721
+    second: sprit sheet naruto_49
+  - first:
+      213: 2803885213358859306
+    second: sprit sheet naruto_50
+  - first:
+      213: 4747963149667566410
+    second: sprit sheet naruto_51
+  - first:
+      213: -1305570988096957775
+    second: sprit sheet naruto_52
+  - first:
+      213: -1344310121642198545
+    second: sprit sheet naruto_53
+  - first:
+      213: 7420756766769352616
+    second: sprit sheet naruto_54
+  - first:
+      213: 497417522601099506
+    second: sprit sheet naruto_55
+  - first:
+      213: 1995191279458887646
+    second: sprit sheet naruto_56
+  - first:
+      213: 2574765408502637401
+    second: sprit sheet naruto_57
+  - first:
+      213: 1534282126929477285
+    second: sprit sheet naruto_58
+  - first:
+      213: 5890578771384841777
+    second: sprit sheet naruto_59
+  - first:
+      213: 1401463799272973106
+    second: sprit sheet naruto_60
+  - first:
+      213: 3637352163405242225
+    second: sprit sheet naruto_61
+  - first:
+      213: -1961706576258751712
+    second: sprit sheet naruto_62
+  - first:
+      213: 2923204405261944841
+    second: sprit sheet naruto_63
+  - first:
+      213: -6740045243746498800
+    second: sprit sheet naruto_64
+  - first:
+      213: -641021143461596335
+    second: sprit sheet naruto_65
+  - first:
+      213: 3817060718305188495
+    second: sprit sheet naruto_66
+  - first:
+      213: 4362105037414552821
+    second: sprit sheet naruto_67
+  - first:
+      213: 9185521100655985518
+    second: sprit sheet naruto_68
+  - first:
+      213: -3731537032194622532
+    second: sprit sheet naruto_69
+  - first:
+      213: 2498919425796613516
+    second: sprit sheet naruto_70
+  - first:
+      213: 2663557251357859181
+    second: sprit sheet naruto_71
+  - first:
+      213: -1735624696519686468
+    second: sprit sheet naruto_72
+  - first:
+      213: -4908216499481583332
+    second: sprit sheet naruto_73
+  - first:
+      213: 6201825437207462189
+    second: sprit sheet naruto_74
+  - first:
+      213: 4802777353294100852
+    second: sprit sheet naruto_75
+  - first:
+      213: 1821356892022437323
+    second: sprit sheet naruto_76
+  - first:
+      213: 1776161302631535002
+    second: sprit sheet naruto_77
+  - first:
+      213: 5917124698169148819
+    second: sprit sheet naruto_78
+  - first:
+      213: -3621444389290918472
+    second: sprit sheet naruto_79
+  - first:
+      213: -6836182790984446020
+    second: sprit sheet naruto_80
+  - first:
+      213: 1064755499254470999
+    second: sprit sheet naruto_81
+  - first:
+      213: -3765877324560616383
+    second: sprit sheet naruto_82
+  - first:
+      213: 5519707975002771501
+    second: sprit sheet naruto_83
+  - first:
+      213: -8598040921774527758
+    second: sprit sheet naruto_84
+  - first:
+      213: 1985016766688004105
+    second: sprit sheet naruto_85
+  - first:
+      213: -4358721031154253952
+    second: sprit sheet naruto_86
+  - first:
+      213: 7178115146820954034
+    second: sprit sheet naruto_87
+  - first:
+      213: -2815453947858018129
+    second: sprit sheet naruto_88
+  - first:
+      213: 9054021029465024843
+    second: sprit sheet naruto_89
+  - first:
+      213: -2214476375828046781
+    second: sprit sheet naruto_90
+  - first:
+      213: -3959720483584950058
+    second: sprit sheet naruto_91
+  - first:
+      213: -7799150764657463178
+    second: sprit sheet naruto_92
+  - first:
+      213: 5568889652389483402
+    second: sprit sheet naruto_93
+  - first:
+      213: 3820781127509005111
+    second: sprit sheet naruto_94
+  - first:
+      213: -1670702864288336411
+    second: sprit sheet naruto_95
+  - first:
+      213: -6619174780470598189
+    second: sprit sheet naruto_96
+  - first:
+      213: -1742850890337931397
+    second: sprit sheet naruto_97
+  - first:
+      213: -6685556902785719386
+    second: sprit sheet naruto_98
+  - first:
+      213: -8297133405500579454
+    second: sprit sheet naruto_99
+  - first:
+      213: -786828299081358973
+    second: sprit sheet naruto_100
+  - first:
+      213: -2228445711976647932
+    second: sprit sheet naruto_101
+  - first:
+      213: -1775300403088525787
+    second: sprit sheet naruto_102
+  - first:
+      213: -9201514667119170012
+    second: sprit sheet naruto_103
+  - first:
+      213: -2558273684691865096
+    second: sprit sheet naruto_104
+  - first:
+      213: 7405518374609835667
+    second: sprit sheet naruto_105
+  - first:
+      213: -2435456832988099719
+    second: sprit sheet naruto_106
+  - first:
+      213: 9080143968479959121
+    second: sprit sheet naruto_107
+  - first:
+      213: -776313627010402317
+    second: sprit sheet naruto_108
+  - first:
+      213: -5136822811703862214
+    second: sprit sheet naruto_109
+  - first:
+      213: -3044244872904730026
+    second: sprit sheet naruto_110
+  - first:
+      213: -6620658085330864121
+    second: sprit sheet naruto_111
+  - first:
+      213: -5969612287209320229
+    second: sprit sheet naruto_112
+  - first:
+      213: 7912457988080945620
+    second: sprit sheet naruto_113
+  - first:
+      213: -4221507743986281765
+    second: sprit sheet naruto_114
+  - first:
+      213: 8817074757754451367
+    second: sprit sheet naruto_115
+  - first:
+      213: 3356515790158693196
+    second: sprit sheet naruto_116
+  - first:
+      213: -509930282336839352
+    second: sprit sheet naruto_117
+  - first:
+      213: -8376940752446817875
+    second: sprit sheet naruto_118
+  - first:
+      213: -5551350309855074247
+    second: sprit sheet naruto_119
+  - first:
+      213: -2613672065252788088
+    second: sprit sheet naruto_120
+  - first:
+      213: 2329011586648633988
+    second: sprit sheet naruto_121
+  - first:
+      213: 7257506018074910399
+    second: sprit sheet naruto_122
+  - first:
+      213: 8244295279438154079
+    second: sprit sheet naruto_123
+  - first:
+      213: 87951140561213447
+    second: sprit sheet naruto_124
+  - first:
+      213: 3913390770485814897
+    second: sprit sheet naruto_125
+  - first:
+      213: 2635557277910801637
+    second: sprit sheet naruto_126
+  - first:
+      213: 1931188059810902474
+    second: sprit sheet naruto_127
+  - first:
+      213: -2270334269015602121
+    second: sprit sheet naruto_128
+  - first:
+      213: -2280902988471872655
+    second: sprit sheet naruto_129
+  - first:
+      213: -8212621190355187926
+    second: sprit sheet naruto_130
+  - first:
+      213: 8390003432615819077
+    second: sprit sheet naruto_131
+  - first:
+      213: 3985608570585933147
+    second: sprit sheet naruto_132
+  - first:
+      213: 2295064261585066796
+    second: sprit sheet naruto_133
+  - first:
+      213: -1246573596091786341
+    second: sprit sheet naruto_134
+  - first:
+      213: -6282159862569510674
+    second: sprit sheet naruto_135
+  - first:
+      213: 6304248327933128185
+    second: sprit sheet naruto_136
+  - first:
+      213: -2658959868559279571
+    second: sprit sheet naruto_137
+  - first:
+      213: 5024890203607649957
+    second: sprit sheet naruto_138
+  - first:
+      213: -1203665505962367929
+    second: sprit sheet naruto_139
+  - first:
+      213: 289832395449391913
+    second: sprit sheet naruto_140
+  - first:
+      213: -5822694986267894235
+    second: sprit sheet naruto_141
+  - first:
+      213: 4698985084233667948
+    second: sprit sheet naruto_142
+  - first:
+      213: -8837409930739038275
+    second: sprit sheet naruto_143
+  - first:
+      213: -6497980340982391800
+    second: sprit sheet naruto_144
+  - first:
+      213: 5434718801433143510
+    second: sprit sheet naruto_145
+  - first:
+      213: -7422282229198541841
+    second: sprit sheet naruto_146
+  - first:
+      213: -6566959410421345083
+    second: sprit sheet naruto_147
+  - first:
+      213: 2999238839038447155
+    second: sprit sheet naruto_148
+  - first:
+      213: -540865847521374076
+    second: sprit sheet naruto_149
+  - first:
+      213: 3330891593021000053
+    second: sprit sheet naruto_150
+  - first:
+      213: 8449190465624253276
+    second: sprit sheet naruto_151
+  - first:
+      213: -6200244219621981469
+    second: sprit sheet naruto_152
+  - first:
+      213: -5650803563053666463
+    second: sprit sheet naruto_153
+  - first:
+      213: 4535875866261846234
+    second: sprit sheet naruto_154
+  - first:
+      213: 7903485960215233246
+    second: sprit sheet naruto_155
+  - first:
+      213: -8065028859296489162
+    second: sprit sheet naruto_156
+  - first:
+      213: 1681369870300877151
+    second: sprit sheet naruto_157
+  - first:
+      213: -5480032307109208500
+    second: sprit sheet naruto_158
+  - first:
+      213: -3465971844328935643
+    second: sprit sheet naruto_159
+  - first:
+      213: 6286085951203750006
+    second: sprit sheet naruto_160
+  - first:
+      213: -92963243436605323
+    second: sprit sheet naruto_161
+  - first:
+      213: -2689021001436400637
+    second: sprit sheet naruto_162
+  - first:
+      213: 5735893518158921035
+    second: sprit sheet naruto_163
+  - first:
+      213: -7299042006713518438
+    second: sprit sheet naruto_164
+  - first:
+      213: -1054325791617971948
+    second: sprit sheet naruto_165
+  - first:
+      213: 748137196930374820
+    second: sprit sheet naruto_166
+  - first:
+      213: 5729367230091709770
+    second: sprit sheet naruto_167
+  - first:
+      213: -713877914135712964
+    second: sprit sheet naruto_168
+  - first:
+      213: 5856491739690252516
+    second: sprit sheet naruto_169
+  - first:
+      213: -2924846340781065839
+    second: sprit sheet naruto_170
+  - first:
+      213: -4278023450980882005
+    second: sprit sheet naruto_171
+  - first:
+      213: 3362110009459944783
+    second: sprit sheet naruto_172
+  - first:
+      213: 9061832268340074680
+    second: sprit sheet naruto_173
+  - first:
+      213: 3924041743062589149
+    second: sprit sheet naruto_174
+  - first:
+      213: 3813334078913187455
+    second: sprit sheet naruto_175
+  - first:
+      213: -5391907984227080034
+    second: sprit sheet naruto_176
+  - first:
+      213: 5700148047351304624
+    second: sprit sheet naruto_177
+  - first:
+      213: 1801087503090015402
+    second: sprit sheet naruto_178
+  - first:
+      213: -7264935622819037345
+    second: sprit sheet naruto_179
+  - first:
+      213: 6830898185186137272
+    second: sprit sheet naruto_180
+  - first:
+      213: -8146184713221729470
+    second: sprit sheet naruto_181
+  - first:
+      213: 8868425257629051826
+    second: sprit sheet naruto_182
+  - first:
+      213: -4602430530853135747
+    second: sprit sheet naruto_183
+  - first:
+      213: -1159831134910488979
+    second: sprit sheet naruto_184
+  - first:
+      213: 4339664690234437488
+    second: sprit sheet naruto_185
+  - first:
+      213: -6910795163321948944
+    second: sprit sheet naruto_186
+  - first:
+      213: 82599664602349275
+    second: sprit sheet naruto_187
+  - first:
+      213: 7492199669256260602
+    second: sprit sheet naruto_188
+  - first:
+      213: 2746748757015109600
+    second: sprit sheet naruto_189
+  - first:
+      213: -7288544128071255589
+    second: sprit sheet naruto_190
+  - first:
+      213: -5478716965062874876
+    second: sprit sheet naruto_191
+  - first:
+      213: 1674694781343078246
+    second: sprit sheet naruto_192
+  - first:
+      213: -3620000818047503548
+    second: sprit sheet naruto_193
+  - first:
+      213: -2987987994828308663
+    second: sprit sheet naruto_194
+  - first:
+      213: 130465971818311506
+    second: sprit sheet naruto_195
+  - first:
+      213: 4992571911509134796
+    second: sprit sheet naruto_196
+  - first:
+      213: 8257244491570720390
+    second: sprit sheet naruto_197
+  - first:
+      213: -7183531443946162410
+    second: sprit sheet naruto_198
+  - first:
+      213: 4905793252464726702
+    second: sprit sheet naruto_199
+  - first:
+      213: 91860315415653209
+    second: sprit sheet naruto_200
+  - first:
+      213: 3783176799248957596
+    second: sprit sheet naruto_201
+  - first:
+      213: 592888322134983411
+    second: sprit sheet naruto_202
+  - first:
+      213: -5987581465714892406
+    second: sprit sheet naruto_203
+  - first:
+      213: -3700703067625613928
+    second: sprit sheet naruto_204
+  - first:
+      213: 5794616784214833617
+    second: sprit sheet naruto_205
+  - first:
+      213: 4774696702312375089
+    second: sprit sheet naruto_206
+  - first:
+      213: 6401540619247566367
+    second: sprit sheet naruto_207
+  - first:
+      213: -1935397043968974961
+    second: sprit sheet naruto_208
+  - first:
+      213: -5795566082139234643
+    second: sprit sheet naruto_209
+  - first:
+      213: -8559100828688011298
+    second: sprit sheet naruto_210
+  - first:
+      213: -5490906093693612925
+    second: sprit sheet naruto_211
+  - first:
+      213: -7693203020729982220
+    second: sprit sheet naruto_212
+  - first:
+      213: -8097142035907673100
+    second: sprit sheet naruto_213
+  - first:
+      213: 3601795258325800485
+    second: sprit sheet naruto_214
+  - first:
+      213: -8819727585229537658
+    second: sprit sheet naruto_215
+  - first:
+      213: 4619410390955449968
+    second: sprit sheet naruto_216
+  - first:
+      213: -3934312754038583960
+    second: sprit sheet naruto_217
+  - first:
+      213: 77445869495113571
+    second: sprit sheet naruto_218
+  - first:
+      213: 8816770663142221812
+    second: sprit sheet naruto_219
+  - first:
+      213: -537350550028933604
+    second: sprit sheet naruto_220
+  - first:
+      213: -806413458331434597
+    second: sprit sheet naruto_221
+  - first:
+      213: 3373973120802703189
+    second: sprit sheet naruto_222
+  - first:
+      213: -3531094178131691
+    second: sprit sheet naruto_223
+  - first:
+      213: -6319233292444531046
+    second: sprit sheet naruto_224
+  - first:
+      213: -642251384009928741
+    second: sprit sheet naruto_225
+  - first:
+      213: 1234316842412913056
+    second: sprit sheet naruto_226
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sprit sheet naruto_0
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 2745
+        width: 76
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4365cee949142f90800000000000000
+      internalID: -6979425717188205746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 2739
+        width: 76
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343910d325903cb80800000000000000
+      internalID: -8375840633163508925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_2
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 2743
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8df220910601ca0800000000000000
+      internalID: -6048228639031437090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_3
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 2741
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3a15f9935717780800000000000000
+      internalID: -8687033315874462735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_4
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 2741
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea506c7362d26dc0800000000000000
+      internalID: -3647121423486395668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_5
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 2743
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8598dbebc8317cc0800000000000000
+      internalID: -3715125769117592178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_6
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 2743
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ee361e8c03bfa30800000000000000
+      internalID: 4250044312687210036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_7
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2741
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fb49b4bf82ae860800000000000000
+      internalID: 7559899984264740733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_8
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 2743
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe1dbe5d94d17400800000000000000
+      internalID: 320270820884422394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_9
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 2743
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc16aa2de9c41e690800000000000000
+      internalID: -7574688853237538357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_10
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 2741
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b6b5430d18c7c20800000000000000
+      internalID: 3205579766012537731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_11
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 2662
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3ce32208f4129b0800000000000000
+      internalID: -5106713090712484913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_12
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2662
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54eb542a6c6f0e820800000000000000
+      internalID: 2945625489286741573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_13
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2662
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75831278622fdb520800000000000000
+      internalID: 2719595997291427927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_14
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 2662
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73381a2181738b300800000000000000
+      internalID: 268024754359862071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_15
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 2733
+        width: 72
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3632a84f26bcdd0f0800000000000000
+      internalID: -1090491908883864733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_16
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 2727
+        width: 76
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f227133d7eec6b0800000000000000
+      internalID: -5274023219350589640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_17
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 2732
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4eae9e56d1cf2b20800000000000000
+      internalID: 3111918993990921805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_18
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 2732
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ce3aba65b22db10800000000000000
+      internalID: 2004712435380120708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_19
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 2732
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68587cd670f8f7d00800000000000000
+      internalID: 972653306604651910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_20
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 2732
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1514c8ba8a4571640800000000000000
+      internalID: 5050598590528635217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_21
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2732
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765ec07fda1bd1540800000000000000
+      internalID: 4980332123673912679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_22
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 2732
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f88a31d5aa67fd0800000000000000
+      internalID: -2344499239261270268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_23
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 2732
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ffcacbafbdc3c20800000000000000
+      internalID: 3187664506225229613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_24
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 2732
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256a27a9b623d8320800000000000000
+      internalID: 2561759200777774674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_25
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 2732
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf1de378a8b9b170800000000000000
+      internalID: 8194784030616264630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_26
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 2732
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a39a144be669b40800000000000000
+      internalID: 5446662519825971738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_27
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 2732
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8db268f6e0da5340800000000000000
+      internalID: 4853421238873406858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_28
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 2660
+        width: 34
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ce6ca5c20c8c740800000000000000
+      internalID: 5172595468769094795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_29
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 2686
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeaffb1ae14646a0800000000000000
+      internalID: -6465407741295874386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_30
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 2683
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ea39d4b67941a10800000000000000
+      internalID: 1879293431639158388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_31
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 2733
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd883363f53b1bc0800000000000000
+      internalID: -3811393340181017130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_32
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 2714
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68febe19ebf8dac50800000000000000
+      internalID: 6678151871115030406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_33
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 2733
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e208ed2a9e32620800000000000000
+      internalID: 2748297083353050701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_34
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 2732
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64787b79ec23b7750800000000000000
+      internalID: 6303687966325180230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_35
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 2723
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9742acb715117b10800000000000000
+      internalID: 1977384903085541275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_36
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 2713
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85130c9f36914cc60800000000000000
+      internalID: 7837417168714084696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_37
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 2715
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b368f08bf071208e0800000000000000
+      internalID: -1728793950676875717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_38
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 2713
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41914db74d1e4def0800000000000000
+      internalID: -84194190286382828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_39
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 2721
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1942cb45c0c6760800000000000000
+      internalID: 7452345041464627625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_40
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 2714
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910a73d84019221a0800000000000000
+      internalID: -6835741835659861991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_41
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 2699
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4909c52273921f0800000000000000
+      internalID: -1069262815802387250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_42
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 2701
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6e249d6f8e3a950800000000000000
+      internalID: 6459262437484062463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_43
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 2689
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3f7a6cb572452f0800000000000000
+      internalID: -985119143358893110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_44
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2699
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11efe218f7c03130800000000000000
+      internalID: 3544552775024107804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_45
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 2703
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98df9989c8585d020800000000000000
+      internalID: 2365944018155208073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_46
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 2690
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2516df80111b040800000000000000
+      internalID: 4661525819613598435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_47
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 2700
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bace08c90d9c529d0800000000000000
+      internalID: -2799609695524819797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_48
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 2690
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6cf169076b80d70800000000000000
+      internalID: 9009651649225934547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_49
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 2690
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ca4d7eafa251dc0800000000000000
+      internalID: -3668979064303735721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_50
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 2694
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24a935feb669e620800000000000000
+      internalID: 2803885213358859306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_51
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 2660
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43849e245724e140800000000000000
+      internalID: 4747963149667566410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_52
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 2652
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2dc618a1ea1ede0800000000000000
+      internalID: -1305570988096957775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_53
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 2651
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9fd8b111d085de0800000000000000
+      internalID: -1344310121642198545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_54
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 2651
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af0dd766f2dbf660800000000000000
+      internalID: 7420756766769352616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_55
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 2572
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f081b3f99e27e600800000000000000
+      internalID: 497417522601099506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_56
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 2572
+        width: 37
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7aa1fc5e750bb10800000000000000
+      internalID: 1995191279458887646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_57
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 2572
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95363c15f776bb320800000000000000
+      internalID: 2574765408502637401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_58
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 2572
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aebcd8277dda4510800000000000000
+      internalID: 1534282126929477285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_59
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 2572
+        width: 41
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136b9d5de2a8fb150800000000000000
+      internalID: 5890578771384841777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_60
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2573
+        width: 48
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2332c3176eff27310800000000000000
+      internalID: 1401463799272973106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_61
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 2610
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f94c665887a7230800000000000000
+      internalID: 3637352163405242225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_62
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 2628
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023ac80334e96c4e0800000000000000
+      internalID: -1961706576258751712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_63
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 2610
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908ce753bee419820800000000000000
+      internalID: 2923204405261944841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_64
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 2610
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017cd64af8c8672a0800000000000000
+      internalID: -6740045243746498800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_65
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 2625
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153f4729aa2aa17f0800000000000000
+      internalID: -641021143461596335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_66
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 2611
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a9da8ef7ce8f430800000000000000
+      internalID: 3817060718305188495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_67
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 2618
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4590c8b6f498c30800000000000000
+      internalID: 4362105037414552821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_68
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 2617
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63847926c6897f70800000000000000
+      internalID: 9185521100655985518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_69
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 2582
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbf2d9f6dae63cc0800000000000000
+      internalID: -3731537032194622532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_70
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 2584
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c852ee85af1fda220800000000000000
+      internalID: 2498919425796613516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_71
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 2585
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dd91e353bd6f420800000000000000
+      internalID: 2663557251357859181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_72
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 2564
+        width: 61
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb68c84c882d9e7e0800000000000000
+      internalID: -1735624696519686468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_73
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 2466
+        width: 130
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1160bb391382ebb0800000000000000
+      internalID: -4908216499481583332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_74
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 2567
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d218bbf506f411650800000000000000
+      internalID: 6201825437207462189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_75
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 2568
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479b26e7e84e6a240800000000000000
+      internalID: 4802777353294100852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_76
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 2565
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5f43e7172c64910800000000000000
+      internalID: 1821356892022437323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_77
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2482
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91d5235b4136a810800000000000000
+      internalID: 1776161302631535002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_78
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 2482
+        width: 63
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395001e0099dd1250800000000000000
+      internalID: 5917124698169148819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_79
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 2482
+        width: 64
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdbb72e38b0ebdc0800000000000000
+      internalID: -3621444389290918472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_80
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 2482
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfcbb3a8fff021a0800000000000000
+      internalID: -6836182790984446020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_81
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 2544
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759d4b93c75c6ce00800000000000000
+      internalID: 1064755499254470999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_82
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 2540
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144bdd9968aecbbc0800000000000000
+      internalID: -3765877324560616383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_83
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 2540
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d205ee99821f99c40800000000000000
+      internalID: 5519707975002771501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_84
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 2540
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa6b55065f9da880800000000000000
+      internalID: -8598040921774527758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_85
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 2478
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90802a37b323c8b10800000000000000
+      internalID: 1985016766688004105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_86
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 2478
+        width: 106
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fb60fc056b283c0800000000000000
+      internalID: -4358721031154253952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_87
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 2392
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b72d1bd1b9cd9360800000000000000
+      internalID: 7178115146820954034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_88
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 2392
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0a3742d8f7de8d0800000000000000
+      internalID: -2815453947858018129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_89
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 2398
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49ed22f72856ad70800000000000000
+      internalID: 9054021029465024843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_90
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2392
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c564f08799441e0800000000000000
+      internalID: -2214476375828046781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_91
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 2398
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0c41e133f3c09c0800000000000000
+      internalID: -3959720483584950058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_92
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 2392
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67030e283b9d3c390800000000000000
+      internalID: -7799150764657463178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_93
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2302
+        width: 49
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83160432aba84d40800000000000000
+      internalID: 5568889652389483402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_94
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2302
+        width: 47
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733d0bd2134260530800000000000000
+      internalID: 3820781127509005111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_95
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 2307
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5bdd0c89870d8e0800000000000000
+      internalID: -1670702864288336411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_96
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 2302
+        width: 61
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d563d76b97f324a0800000000000000
+      internalID: -6619174780470598189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_97
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 2317
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f2fe8695620d7e0800000000000000
+      internalID: -1742850890337931397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_98
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 2319
+        width: 70
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3ebc32b612833a0800000000000000
+      internalID: -6685556902785719386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_99
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 2343
+        width: 44
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2816c17b029aadc80800000000000000
+      internalID: -8297133405500579454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_100
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 2303
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381e70ea4df9415f0800000000000000
+      internalID: -786828299081358973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_101
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 2309
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403b3688e68f211e0800000000000000
+      internalID: -2228445711976647932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_102
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 2302
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526fc4870bddc57e0800000000000000
+      internalID: -1775300403088525787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_103
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2213
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ea0d67927ad4080800000000000000
+      internalID: -9201514667119170012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_104
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2212
+        width: 43
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f136b953af2f7cd0800000000000000
+      internalID: -2558273684691865096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_105
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2212
+        width: 43
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3965f30c9bfa5c660800000000000000
+      internalID: 7405518374609835667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_106
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2130
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b42fbf9e4833ed0800000000000000
+      internalID: -2435456832988099719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_107
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 2130
+        width: 50
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15857a6a4d6230e70800000000000000
+      internalID: 9080143968479959121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_108
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 2132
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7ffbb8edaf935f0800000000000000
+      internalID: -776313627010402317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_109
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 2131
+        width: 37
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c944a6ed656b8b0800000000000000
+      internalID: -5136822811703862214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_110
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 2131
+        width: 37
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a953dca6ba0c5d0800000000000000
+      internalID: -3044244872904730026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_111
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 2130
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70839849c82be14a0800000000000000
+      internalID: -6620658085330864121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_112
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 2132
+        width: 60
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0d41ec04da72da0800000000000000
+      internalID: -5969612287209320229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_113
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 2130
+        width: 70
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d944cf3e92becd60800000000000000
+      internalID: 7912457988080945620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_114
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2135
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd21327c2113a65c0800000000000000
+      internalID: -4221507743986281765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_115
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 2141
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5740ef6ca8c5a70800000000000000
+      internalID: 8817074757754451367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_116
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2048
+        width: 77
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43066bd35db49e20800000000000000
+      internalID: 3356515790158693196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_117
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2048
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84919152c1d5ce8f0800000000000000
+      internalID: -509930282336839352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_118
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2052
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9f9e1c4c02fbb80800000000000000
+      internalID: -8376940752446817875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_119
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 2052
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93865553e44a5f2b0800000000000000
+      internalID: -5551350309855074247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_120
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2048
+        width: 47
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888fe3fba1f5abbd0800000000000000
+      internalID: -2613672065252788088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_121
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 2048
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482f5fbc2bf425020800000000000000
+      internalID: 2329011586648633988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_122
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1966
+        width: 50
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe5d928547d7b460800000000000000
+      internalID: 7257506018074910399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_123
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1966
+        width: 80
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59475260ee996270800000000000000
+      internalID: 8244295279438154079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_124
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 1966
+        width: 78
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708ddbaa817783100800000000000000
+      internalID: 87951140561213447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_125
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1967
+        width: 55
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1766916fb282f4630800000000000000
+      internalID: 3913390770485814897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_126
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1966
+        width: 83
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec91176161639420800000000000000
+      internalID: 2635557277910801637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_127
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1966
+        width: 80
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1318bfe45fcca10800000000000000
+      internalID: 1931188059810902474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_128
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1884
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ccde5d2072e70e0800000000000000
+      internalID: -2270334269015602121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_129
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1884
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173d10511da9850e0800000000000000
+      internalID: -2280902988471872655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_130
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1884
+        width: 34
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27880a2a88e60e80800000000000000
+      internalID: -8212621190355187926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_131
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1803
+        width: 48
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547bf597ba74f6470800000000000000
+      internalID: 8390003432615819077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_132
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1803
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55e687d0e9bf4730800000000000000
+      internalID: 3985608570585933147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_133
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1806
+        width: 61
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bd87049c4b9df10800000000000000
+      internalID: 2295064261585066796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_134
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1803
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b51924be743bee0800000000000000
+      internalID: -1246573596091786341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_135
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1720
+        width: 65
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8d359a3e841d8a0800000000000000
+      internalID: -6282159862569510674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_136
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1724
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fded42f3703d7750800000000000000
+      internalID: 6304248327933128185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_137
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1721
+        width: 75
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a318a561a791bd0800000000000000
+      internalID: -2658959868559279571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_138
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1720
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aecf55640ffbb540800000000000000
+      internalID: 5024890203607649957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_139
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1720
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744e8b08998bb4fe0800000000000000
+      internalID: -1203665505962367929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_140
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1644
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b592f2701b50400800000000000000
+      internalID: 289832395449391913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_141
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1639
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52edd0c82c1a13fa0800000000000000
+      internalID: -5822694986267894235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_142
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 1639
+        width: 56
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c655b9ea906263140800000000000000
+      internalID: 4698985084233667948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_143
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1563
+        width: 52
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db74ac79d763b5580800000000000000
+      internalID: -8837409930739038275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_144
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1556
+        width: 46
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cd542ce4982d5a0800000000000000
+      internalID: -6497980340982391800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_145
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1559
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d82f8d94fffb6b40800000000000000
+      internalID: 5434718801433143510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_146
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1561
+        width: 58
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb2de133a1cef890800000000000000
+      internalID: -7422282229198541841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_147
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1479
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c45d6f95397dd4a0800000000000000
+      internalID: -6566959410421345083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_148
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1481
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e017d55df6f9920800000000000000
+      internalID: 2999238839038447155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_149
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1478
+        width: 55
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480195790657e78f0800000000000000
+      internalID: -540865847521374076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_150
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1396
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5790a5b8144b93e20800000000000000
+      internalID: 3330891593021000053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_151
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1408
+        width: 73
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53a62776fd814570800000000000000
+      internalID: 8449190465624253276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_152
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1403
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e243c88bbe44f9a0800000000000000
+      internalID: -6200244219621981469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_153
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1310
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16faca049105491b0800000000000000
+      internalID: -5650803563053666463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_154
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1315
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8fdc9711ba2fe30800000000000000
+      internalID: 4535875866261846234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_155
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1310
+        width: 46
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed28ae93b92dead60800000000000000
+      internalID: 7903485960215233246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_156
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1310
+        width: 49
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631eb5a9bf2431090800000000000000
+      internalID: -8065028859296489162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_157
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1228
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51145f1dfc655710800000000000000
+      internalID: 1681369870300877151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_158
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1228
+        width: 55
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e5711b6a303f3b0800000000000000
+      internalID: -5480032307109208500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_159
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1228
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fa44998f466efc0800000000000000
+      internalID: -3465971844328935643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_160
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1228
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670b2151ed9ac3750800000000000000
+      internalID: 6286085951203750006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_161
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1146
+        width: 65
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5700bc13c6ab5bef0800000000000000
+      internalID: -92963243436605323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_162
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1146
+        width: 83
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30471df65adaeaad0800000000000000
+      internalID: -2689021001436400637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_163
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1146
+        width: 83
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4df353c3ccf99f40800000000000000
+      internalID: 5735893518158921035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_164
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1146
+        width: 80
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96bf2587f794ba90800000000000000
+      internalID: -7299042006713518438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_165
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1146
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419041157484e51f0800000000000000
+      internalID: -1054325791617971948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_166
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1049
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac9a4a11dae16a00800000000000000
+      internalID: 748137196930374820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_167
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1049
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d4169e32dc28f40800000000000000
+      internalID: 5729367230091709770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_168
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1049
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ba1f2c1dbc716f0800000000000000
+      internalID: -713877914135712964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_169
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 955
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e83f3e4530764150800000000000000
+      internalID: 5856491739690252516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_170
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 954
+        width: 77
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199b423efbbd867d0800000000000000
+      internalID: -2924846340781065839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_171
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 954
+        width: 74
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba96e77565861a4c0800000000000000
+      internalID: -4278023450980882005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_172
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 953
+        width: 77
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d25a98d3d98ae20800000000000000
+      internalID: 3362110009459944783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_173
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 853
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b81598bf6812cd70800000000000000
+      internalID: 9061832268340074680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_174
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 853
+        width: 83
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddedc03cc2ff47630800000000000000
+      internalID: 3924041743062589149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_175
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 853
+        width: 83
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e038f042fabe430800000000000000
+      internalID: 3813334078913187455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_176
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 853
+        width: 80
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e986d8281481c25b0800000000000000
+      internalID: -5391907984227080034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_177
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 755
+        width: 73
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1d289c27efa1f40800000000000000
+      internalID: 5700148047351304624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_178
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 755
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac531f9a8fbef810800000000000000
+      internalID: 1801087503090015402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_179
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 755
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f3ac5da83cd2b90800000000000000
+      internalID: -7264935622819037345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_180
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 755
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b451e035b93cce50800000000000000
+      internalID: 6830898185186137272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_181
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 755
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24393b5e920f2fe80800000000000000
+      internalID: -8146184713221729470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_182
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 755
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbe41ee8c9f21b70800000000000000
+      internalID: 8868425257629051826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_183
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 657
+        width: 63
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a161121d1e020c0800000000000000
+      internalID: -4602430530853135747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_184
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 657
+        width: 71
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ed8345ab377efe0800000000000000
+      internalID: -1159831134910488979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_185
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 657
+        width: 69
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07faab11b06993c30800000000000000
+      internalID: 4339664690234437488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_186
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 559
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f425b6f96ce710a0800000000000000
+      internalID: -6910795163321948944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_187
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 559
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde703315f3752100800000000000000
+      internalID: 82599664602349275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_188
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 560
+        width: 75
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb815067e3a9f760800000000000000
+      internalID: 7492199669256260602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_189
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 460
+        width: 71
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef912d01796e1620800000000000000
+      internalID: 2746748757015109600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_190
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 460
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9bd8c5bb3e9da90800000000000000
+      internalID: -7288544128071255589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_191
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 460
+        width: 91
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4096580a2ffa7f3b0800000000000000
+      internalID: -5478716965062874876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_192
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 460
+        width: 88
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667972dd706bd3710800000000000000
+      internalID: 1674694781343078246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_193
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 460
+        width: 91
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443b7a18f6c23cdc0800000000000000
+      internalID: -3620000818047503548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_194
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 362
+        width: 98
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f702fefb88886d0800000000000000
+      internalID: -2987987994828308663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_195
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 362
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fa1813c128fc100800000000000000
+      internalID: 130465971818311506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_196
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 362
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd4815a3bd294540800000000000000
+      internalID: 4992571911509134796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_197
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 362
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68eaf97cd10a79270800000000000000
+      internalID: 8257244491570720390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_198
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 362
+        width: 90
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6177db23638fe4c90800000000000000
+      internalID: -7183531443946162410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_199
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 362
+        width: 90
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea21baa98f0e41440800000000000000
+      internalID: 4905793252464726702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_200
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 264
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b2e4d587a564100800000000000000
+      internalID: 91860315415653209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_201
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 264
+        width: 80
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90cbb9314b808430800000000000000
+      internalID: 3783176799248957596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_202
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 264
+        width: 79
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f24558a9cc5a3800800000000000000
+      internalID: 592888322134983411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_203
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 269
+        width: 130
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81e9586166d7eca0800000000000000
+      internalID: -5987581465714892406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_204
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 269
+        width: 130
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8951afaca2674acc0800000000000000
+      internalID: -3700703067625613928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_205
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 169
+        width: 90
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d934a8934d9a6050800000000000000
+      internalID: 5794616784214833617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_206
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 170
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133ee837a51234240800000000000000
+      internalID: 4774696702312375089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_207
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 168
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e3c71c647d6d850800000000000000
+      internalID: 6401540619247566367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_208
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 167
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f53e684a61425e0800000000000000
+      internalID: -1935397043968974961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_209
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 68
+        width: 79
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daed9c1ca53029fa0800000000000000
+      internalID: -5795566082139234643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_210
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 68
+        width: 93
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfac45f427f73980800000000000000
+      internalID: -8559100828688011298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_211
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 68
+        width: 91
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c4d56fff16cc3b0800000000000000
+      internalID: -5490906093693612925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_212
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 68
+        width: 85
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f26d6cec904c3590800000000000000
+      internalID: -7693203020729982220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_213
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 68
+        width: 89
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f307d5083c21af80800000000000000
+      internalID: -8097142035907673100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_214
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 68
+        width: 127
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526123e44b52cf130800000000000000
+      internalID: 3601795258325800485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_215
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 68
+        width: 127
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68efdaa7d780a9580800000000000000
+      internalID: -8819727585229537658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_216
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ed5a0a6417b1040800000000000000
+      internalID: 4619410390955449968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_217
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dcd3425638669c0800000000000000
+      internalID: -3934312754038583960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_218
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 5
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367d394ab94231100800000000000000
+      internalID: 77445869495113571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_219
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 4
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f76da274367b5a70800000000000000
+      internalID: 8816770663142221812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_220
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c162aa19582fa88f0800000000000000
+      internalID: -537350550028933604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_221
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1
+        width: 56
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b918f027b3b0fc4f0800000000000000
+      internalID: -806413458331434597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_222
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 2
+        width: 62
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55749236da2c2de20800000000000000
+      internalID: 3373973120802703189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_223
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1
+        width: 63
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51118d11d7473fff0800000000000000
+      internalID: -3531094178131691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_224
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1
+        width: 62
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96850f1dc29d48a0800000000000000
+      internalID: -6319233292444531046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_225
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1
+        width: 59
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfc59fd4c34617f0800000000000000
+      internalID: -642251384009928741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprit sheet naruto_226
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1
+        width: 67
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1bd44e0ac212110800000000000000
+      internalID: 1234316842412913056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sprit sheet naruto_0: -6979425717188205746
+      sprit sheet naruto_1: -8375840633163508925
+      sprit sheet naruto_10: 3205579766012537731
+      sprit sheet naruto_100: -786828299081358973
+      sprit sheet naruto_101: -2228445711976647932
+      sprit sheet naruto_102: -1775300403088525787
+      sprit sheet naruto_103: -9201514667119170012
+      sprit sheet naruto_104: -2558273684691865096
+      sprit sheet naruto_105: 7405518374609835667
+      sprit sheet naruto_106: -2435456832988099719
+      sprit sheet naruto_107: 9080143968479959121
+      sprit sheet naruto_108: -776313627010402317
+      sprit sheet naruto_109: -5136822811703862214
+      sprit sheet naruto_11: -5106713090712484913
+      sprit sheet naruto_110: -3044244872904730026
+      sprit sheet naruto_111: -6620658085330864121
+      sprit sheet naruto_112: -5969612287209320229
+      sprit sheet naruto_113: 7912457988080945620
+      sprit sheet naruto_114: -4221507743986281765
+      sprit sheet naruto_115: 8817074757754451367
+      sprit sheet naruto_116: 3356515790158693196
+      sprit sheet naruto_117: -509930282336839352
+      sprit sheet naruto_118: -8376940752446817875
+      sprit sheet naruto_119: -5551350309855074247
+      sprit sheet naruto_12: 2945625489286741573
+      sprit sheet naruto_120: -2613672065252788088
+      sprit sheet naruto_121: 2329011586648633988
+      sprit sheet naruto_122: 7257506018074910399
+      sprit sheet naruto_123: 8244295279438154079
+      sprit sheet naruto_124: 87951140561213447
+      sprit sheet naruto_125: 3913390770485814897
+      sprit sheet naruto_126: 2635557277910801637
+      sprit sheet naruto_127: 1931188059810902474
+      sprit sheet naruto_128: -2270334269015602121
+      sprit sheet naruto_129: -2280902988471872655
+      sprit sheet naruto_13: 2719595997291427927
+      sprit sheet naruto_130: -8212621190355187926
+      sprit sheet naruto_131: 8390003432615819077
+      sprit sheet naruto_132: 3985608570585933147
+      sprit sheet naruto_133: 2295064261585066796
+      sprit sheet naruto_134: -1246573596091786341
+      sprit sheet naruto_135: -6282159862569510674
+      sprit sheet naruto_136: 6304248327933128185
+      sprit sheet naruto_137: -2658959868559279571
+      sprit sheet naruto_138: 5024890203607649957
+      sprit sheet naruto_139: -1203665505962367929
+      sprit sheet naruto_14: 268024754359862071
+      sprit sheet naruto_140: 289832395449391913
+      sprit sheet naruto_141: -5822694986267894235
+      sprit sheet naruto_142: 4698985084233667948
+      sprit sheet naruto_143: -8837409930739038275
+      sprit sheet naruto_144: -6497980340982391800
+      sprit sheet naruto_145: 5434718801433143510
+      sprit sheet naruto_146: -7422282229198541841
+      sprit sheet naruto_147: -6566959410421345083
+      sprit sheet naruto_148: 2999238839038447155
+      sprit sheet naruto_149: -540865847521374076
+      sprit sheet naruto_15: -1090491908883864733
+      sprit sheet naruto_150: 3330891593021000053
+      sprit sheet naruto_151: 8449190465624253276
+      sprit sheet naruto_152: -6200244219621981469
+      sprit sheet naruto_153: -5650803563053666463
+      sprit sheet naruto_154: 4535875866261846234
+      sprit sheet naruto_155: 7903485960215233246
+      sprit sheet naruto_156: -8065028859296489162
+      sprit sheet naruto_157: 1681369870300877151
+      sprit sheet naruto_158: -5480032307109208500
+      sprit sheet naruto_159: -3465971844328935643
+      sprit sheet naruto_16: -5274023219350589640
+      sprit sheet naruto_160: 6286085951203750006
+      sprit sheet naruto_161: -92963243436605323
+      sprit sheet naruto_162: -2689021001436400637
+      sprit sheet naruto_163: 5735893518158921035
+      sprit sheet naruto_164: -7299042006713518438
+      sprit sheet naruto_165: -1054325791617971948
+      sprit sheet naruto_166: 748137196930374820
+      sprit sheet naruto_167: 5729367230091709770
+      sprit sheet naruto_168: -713877914135712964
+      sprit sheet naruto_169: 5856491739690252516
+      sprit sheet naruto_17: 3111918993990921805
+      sprit sheet naruto_170: -2924846340781065839
+      sprit sheet naruto_171: -4278023450980882005
+      sprit sheet naruto_172: 3362110009459944783
+      sprit sheet naruto_173: 9061832268340074680
+      sprit sheet naruto_174: 3924041743062589149
+      sprit sheet naruto_175: 3813334078913187455
+      sprit sheet naruto_176: -5391907984227080034
+      sprit sheet naruto_177: 5700148047351304624
+      sprit sheet naruto_178: 1801087503090015402
+      sprit sheet naruto_179: -7264935622819037345
+      sprit sheet naruto_18: 2004712435380120708
+      sprit sheet naruto_180: 6830898185186137272
+      sprit sheet naruto_181: -8146184713221729470
+      sprit sheet naruto_182: 8868425257629051826
+      sprit sheet naruto_183: -4602430530853135747
+      sprit sheet naruto_184: -1159831134910488979
+      sprit sheet naruto_185: 4339664690234437488
+      sprit sheet naruto_186: -6910795163321948944
+      sprit sheet naruto_187: 82599664602349275
+      sprit sheet naruto_188: 7492199669256260602
+      sprit sheet naruto_189: 2746748757015109600
+      sprit sheet naruto_19: 972653306604651910
+      sprit sheet naruto_190: -7288544128071255589
+      sprit sheet naruto_191: -5478716965062874876
+      sprit sheet naruto_192: 1674694781343078246
+      sprit sheet naruto_193: -3620000818047503548
+      sprit sheet naruto_194: -2987987994828308663
+      sprit sheet naruto_195: 130465971818311506
+      sprit sheet naruto_196: 4992571911509134796
+      sprit sheet naruto_197: 8257244491570720390
+      sprit sheet naruto_198: -7183531443946162410
+      sprit sheet naruto_199: 4905793252464726702
+      sprit sheet naruto_2: -6048228639031437090
+      sprit sheet naruto_20: 5050598590528635217
+      sprit sheet naruto_200: 91860315415653209
+      sprit sheet naruto_201: 3783176799248957596
+      sprit sheet naruto_202: 592888322134983411
+      sprit sheet naruto_203: -5987581465714892406
+      sprit sheet naruto_204: -3700703067625613928
+      sprit sheet naruto_205: 5794616784214833617
+      sprit sheet naruto_206: 4774696702312375089
+      sprit sheet naruto_207: 6401540619247566367
+      sprit sheet naruto_208: -1935397043968974961
+      sprit sheet naruto_209: -5795566082139234643
+      sprit sheet naruto_21: 4980332123673912679
+      sprit sheet naruto_210: -8559100828688011298
+      sprit sheet naruto_211: -5490906093693612925
+      sprit sheet naruto_212: -7693203020729982220
+      sprit sheet naruto_213: -8097142035907673100
+      sprit sheet naruto_214: 3601795258325800485
+      sprit sheet naruto_215: -8819727585229537658
+      sprit sheet naruto_216: 4619410390955449968
+      sprit sheet naruto_217: -3934312754038583960
+      sprit sheet naruto_218: 77445869495113571
+      sprit sheet naruto_219: 8816770663142221812
+      sprit sheet naruto_22: -2344499239261270268
+      sprit sheet naruto_220: -537350550028933604
+      sprit sheet naruto_221: -806413458331434597
+      sprit sheet naruto_222: 3373973120802703189
+      sprit sheet naruto_223: -3531094178131691
+      sprit sheet naruto_224: -6319233292444531046
+      sprit sheet naruto_225: -642251384009928741
+      sprit sheet naruto_226: 1234316842412913056
+      sprit sheet naruto_23: 3187664506225229613
+      sprit sheet naruto_24: 2561759200777774674
+      sprit sheet naruto_25: 8194784030616264630
+      sprit sheet naruto_26: 5446662519825971738
+      sprit sheet naruto_27: 4853421238873406858
+      sprit sheet naruto_28: 5172595468769094795
+      sprit sheet naruto_29: -6465407741295874386
+      sprit sheet naruto_3: -8687033315874462735
+      sprit sheet naruto_30: 1879293431639158388
+      sprit sheet naruto_31: -3811393340181017130
+      sprit sheet naruto_32: 6678151871115030406
+      sprit sheet naruto_33: 2748297083353050701
+      sprit sheet naruto_34: 6303687966325180230
+      sprit sheet naruto_35: 1977384903085541275
+      sprit sheet naruto_36: 7837417168714084696
+      sprit sheet naruto_37: -1728793950676875717
+      sprit sheet naruto_38: -84194190286382828
+      sprit sheet naruto_39: 7452345041464627625
+      sprit sheet naruto_4: -3647121423486395668
+      sprit sheet naruto_40: -6835741835659861991
+      sprit sheet naruto_41: -1069262815802387250
+      sprit sheet naruto_42: 6459262437484062463
+      sprit sheet naruto_43: -985119143358893110
+      sprit sheet naruto_44: 3544552775024107804
+      sprit sheet naruto_45: 2365944018155208073
+      sprit sheet naruto_46: 4661525819613598435
+      sprit sheet naruto_47: -2799609695524819797
+      sprit sheet naruto_48: 9009651649225934547
+      sprit sheet naruto_49: -3668979064303735721
+      sprit sheet naruto_5: -3715125769117592178
+      sprit sheet naruto_50: 2803885213358859306
+      sprit sheet naruto_51: 4747963149667566410
+      sprit sheet naruto_52: -1305570988096957775
+      sprit sheet naruto_53: -1344310121642198545
+      sprit sheet naruto_54: 7420756766769352616
+      sprit sheet naruto_55: 497417522601099506
+      sprit sheet naruto_56: 1995191279458887646
+      sprit sheet naruto_57: 2574765408502637401
+      sprit sheet naruto_58: 1534282126929477285
+      sprit sheet naruto_59: 5890578771384841777
+      sprit sheet naruto_6: 4250044312687210036
+      sprit sheet naruto_60: 1401463799272973106
+      sprit sheet naruto_61: 3637352163405242225
+      sprit sheet naruto_62: -1961706576258751712
+      sprit sheet naruto_63: 2923204405261944841
+      sprit sheet naruto_64: -6740045243746498800
+      sprit sheet naruto_65: -641021143461596335
+      sprit sheet naruto_66: 3817060718305188495
+      sprit sheet naruto_67: 4362105037414552821
+      sprit sheet naruto_68: 9185521100655985518
+      sprit sheet naruto_69: -3731537032194622532
+      sprit sheet naruto_7: 7559899984264740733
+      sprit sheet naruto_70: 2498919425796613516
+      sprit sheet naruto_71: 2663557251357859181
+      sprit sheet naruto_72: -1735624696519686468
+      sprit sheet naruto_73: -4908216499481583332
+      sprit sheet naruto_74: 6201825437207462189
+      sprit sheet naruto_75: 4802777353294100852
+      sprit sheet naruto_76: 1821356892022437323
+      sprit sheet naruto_77: 1776161302631535002
+      sprit sheet naruto_78: 5917124698169148819
+      sprit sheet naruto_79: -3621444389290918472
+      sprit sheet naruto_8: 320270820884422394
+      sprit sheet naruto_80: -6836182790984446020
+      sprit sheet naruto_81: 1064755499254470999
+      sprit sheet naruto_82: -3765877324560616383
+      sprit sheet naruto_83: 5519707975002771501
+      sprit sheet naruto_84: -8598040921774527758
+      sprit sheet naruto_85: 1985016766688004105
+      sprit sheet naruto_86: -4358721031154253952
+      sprit sheet naruto_87: 7178115146820954034
+      sprit sheet naruto_88: -2815453947858018129
+      sprit sheet naruto_89: 9054021029465024843
+      sprit sheet naruto_9: -7574688853237538357
+      sprit sheet naruto_90: -2214476375828046781
+      sprit sheet naruto_91: -3959720483584950058
+      sprit sheet naruto_92: -7799150764657463178
+      sprit sheet naruto_93: 5568889652389483402
+      sprit sheet naruto_94: 3820781127509005111
+      sprit sheet naruto_95: -1670702864288336411
+      sprit sheet naruto_96: -6619174780470598189
+      sprit sheet naruto_97: -1742850890337931397
+      sprit sheet naruto_98: -6685556902785719386
+      sprit sheet naruto_99: -8297133405500579454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

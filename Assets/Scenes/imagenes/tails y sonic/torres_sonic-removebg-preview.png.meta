@@ -1,0 +1,2184 @@
+fileFormatVersion: 2
+guid: 8e808275af82bb840bc3169ee8313eb9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8242491723177937465
+    second: torres_sonic-removebg-preview_0
+  - first:
+      213: -4152507173793717854
+    second: torres_sonic-removebg-preview_1
+  - first:
+      213: -118813952686716259
+    second: torres_sonic-removebg-preview_2
+  - first:
+      213: 5851398346262729238
+    second: torres_sonic-removebg-preview_3
+  - first:
+      213: -7155451344050469316
+    second: torres_sonic-removebg-preview_4
+  - first:
+      213: -307227163355186302
+    second: torres_sonic-removebg-preview_5
+  - first:
+      213: -7107715792153982488
+    second: torres_sonic-removebg-preview_6
+  - first:
+      213: -1055855216670843754
+    second: torres_sonic-removebg-preview_7
+  - first:
+      213: -3097747222499307704
+    second: torres_sonic-removebg-preview_8
+  - first:
+      213: 1560554223498653630
+    second: torres_sonic-removebg-preview_9
+  - first:
+      213: 6832399451089804438
+    second: torres_sonic-removebg-preview_10
+  - first:
+      213: 1246019577711466545
+    second: torres_sonic-removebg-preview_11
+  - first:
+      213: 2927256317107538421
+    second: torres_sonic-removebg-preview_12
+  - first:
+      213: -7102301645528502139
+    second: torres_sonic-removebg-preview_13
+  - first:
+      213: -2222190131475735493
+    second: torres_sonic-removebg-preview_14
+  - first:
+      213: -119278328210972164
+    second: torres_sonic-removebg-preview_15
+  - first:
+      213: -7797878170999056734
+    second: torres_sonic-removebg-preview_16
+  - first:
+      213: -1943872879214472953
+    second: torres_sonic-removebg-preview_17
+  - first:
+      213: -5001204455952641267
+    second: torres_sonic-removebg-preview_18
+  - first:
+      213: 7887820022618623334
+    second: torres_sonic-removebg-preview_19
+  - first:
+      213: -9196544909153536085
+    second: torres_sonic-removebg-preview_20
+  - first:
+      213: 4402978766372836177
+    second: torres_sonic-removebg-preview_21
+  - first:
+      213: 296513646181984490
+    second: torres_sonic-removebg-preview_22
+  - first:
+      213: 8102054028048398383
+    second: torres_sonic-removebg-preview_23
+  - first:
+      213: -4644953975292451271
+    second: torres_sonic-removebg-preview_24
+  - first:
+      213: -4482552094174748425
+    second: torres_sonic-removebg-preview_25
+  - first:
+      213: -4707048239590368464
+    second: torres_sonic-removebg-preview_26
+  - first:
+      213: 7125403304080391159
+    second: torres_sonic-removebg-preview_27
+  - first:
+      213: -7909090358546161861
+    second: torres_sonic-removebg-preview_28
+  - first:
+      213: 8418453328674109910
+    second: torres_sonic-removebg-preview_29
+  - first:
+      213: -4873037414357315196
+    second: torres_sonic-removebg-preview_30
+  - first:
+      213: -4718175360330696475
+    second: torres_sonic-removebg-preview_31
+  - first:
+      213: -3035479918145391621
+    second: torres_sonic-removebg-preview_32
+  - first:
+      213: -3500215234288887088
+    second: torres_sonic-removebg-preview_33
+  - first:
+      213: -8555513762214990722
+    second: torres_sonic-removebg-preview_34
+  - first:
+      213: -2324812382132844169
+    second: torres_sonic-removebg-preview_35
+  - first:
+      213: 7819648770138753554
+    second: torres_sonic-removebg-preview_36
+  - first:
+      213: -6320397075109684762
+    second: torres_sonic-removebg-preview_37
+  - first:
+      213: 684344455619628929
+    second: torres_sonic-removebg-preview_38
+  - first:
+      213: 8592278373141561142
+    second: torres_sonic-removebg-preview_39
+  - first:
+      213: 8150162673513842633
+    second: torres_sonic-removebg-preview_40
+  - first:
+      213: 5483821779404284281
+    second: torres_sonic-removebg-preview_41
+  - first:
+      213: 7421052303903997677
+    second: torres_sonic-removebg-preview_42
+  - first:
+      213: 7963832558637130450
+    second: torres_sonic-removebg-preview_43
+  - first:
+      213: 8964770421845623355
+    second: torres_sonic-removebg-preview_44
+  - first:
+      213: 5144188542099905508
+    second: torres_sonic-removebg-preview_45
+  - first:
+      213: -7361975518212021251
+    second: torres_sonic-removebg-preview_46
+  - first:
+      213: 362914214373866710
+    second: torres_sonic-removebg-preview_47
+  - first:
+      213: -5129056837489082309
+    second: torres_sonic-removebg-preview_48
+  - first:
+      213: 222286113884645902
+    second: torres_sonic-removebg-preview_49
+  - first:
+      213: 4139251454434011642
+    second: torres_sonic-removebg-preview_50
+  - first:
+      213: 7049466248656008697
+    second: torres_sonic-removebg-preview_51
+  - first:
+      213: 7754694056314480835
+    second: torres_sonic-removebg-preview_52
+  - first:
+      213: 4919447989180473748
+    second: torres_sonic-removebg-preview_53
+  - first:
+      213: -5667923115639796708
+    second: torres_sonic-removebg-preview_54
+  - first:
+      213: -5387617927058308463
+    second: torres_sonic-removebg-preview_55
+  - first:
+      213: -5459239075472536898
+    second: torres_sonic-removebg-preview_56
+  - first:
+      213: -608403850542882294
+    second: torres_sonic-removebg-preview_57
+  - first:
+      213: -1606203940305272940
+    second: torres_sonic-removebg-preview_58
+  - first:
+      213: 7923184243156218083
+    second: torres_sonic-removebg-preview_59
+  - first:
+      213: -7761476162110037466
+    second: torres_sonic-removebg-preview_60
+  - first:
+      213: 3483759371476004237
+    second: torres_sonic-removebg-preview_61
+  - first:
+      213: 9023023225927495156
+    second: torres_sonic-removebg-preview_62
+  - first:
+      213: 8510048805034040040
+    second: torres_sonic-removebg-preview_63
+  - first:
+      213: 7725576633352160347
+    second: torres_sonic-removebg-preview_64
+  - first:
+      213: 1982951830848494826
+    second: torres_sonic-removebg-preview_65
+  - first:
+      213: 2718725475511804095
+    second: torres_sonic-removebg-preview_66
+  - first:
+      213: -8437694376801607712
+    second: torres_sonic-removebg-preview_67
+  - first:
+      213: -2619911053519025239
+    second: torres_sonic-removebg-preview_68
+  - first:
+      213: 3965686883583275173
+    second: torres_sonic-removebg-preview_69
+  - first:
+      213: 9014432425751724382
+    second: torres_sonic-removebg-preview_70
+  - first:
+      213: 124162896037381678
+    second: torres_sonic-removebg-preview_71
+  - first:
+      213: 680320157247549017
+    second: torres_sonic-removebg-preview_72
+  - first:
+      213: -6062862771634856901
+    second: torres_sonic-removebg-preview_73
+  - first:
+      213: 1253020220577771012
+    second: torres_sonic-removebg-preview_74
+  - first:
+      213: -6075043760249983097
+    second: torres_sonic-removebg-preview_75
+  - first:
+      213: -91232787158706434
+    second: torres_sonic-removebg-preview_76
+  - first:
+      213: 2055965113340610063
+    second: torres_sonic-removebg-preview_77
+  - first:
+      213: -6965932281361874219
+    second: torres_sonic-removebg-preview_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 977
+        width: 132
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5b1e7c279cc9d80800000000000000
+      internalID: -8242491723177937465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 991
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1a3c2f9b45f56c0800000000000000
+      internalID: -4152507173793717854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 979
+        width: 72
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a8fbbe653e95ef0800000000000000
+      internalID: -118813952686716259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 925
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6125c4c3bc7543150800000000000000
+      internalID: 5851398346262729238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 828
+        width: 102
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36c74ee9eab2bc90800000000000000
+      internalID: -7155451344050469316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 925
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bfcdec5828cbbf0800000000000000
+      internalID: -307227163355186302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 925
+        width: 72
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e94a3435225c5d90800000000000000
+      internalID: -7107715792153982488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 874
+        width: 71
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c571c4649d851f0800000000000000
+      internalID: -1055855216670843754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 860
+        width: 37
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fc9fe40579205d0800000000000000
+      internalID: -3097747222499307704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 885
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf6f505cc338a510800000000000000
+      internalID: 1560554223498653630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 828
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c18c5e91f81de50800000000000000
+      internalID: 6832399451089804438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 798
+        width: 30
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1389ca84430ca4110800000000000000
+      internalID: 1246019577711466545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 841
+        width: 57
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f986b37c14bf9820800000000000000
+      internalID: 2927256317107538421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 841
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580f992784e8f6d90800000000000000
+      internalID: -7102301645528502139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 796
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c920e59d13921e0800000000000000
+      internalID: -2222190131475735493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 796
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf125911efc385ef0800000000000000
+      internalID: -119278328210972164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 796
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a614df4e1f58c390800000000000000
+      internalID: -7797878170999056734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 767
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701d7e95ae9f505e0800000000000000
+      internalID: -1943872879214472953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 772
+        width: 85
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0397d97b07289ab0800000000000000
+      internalID: -5001204455952641267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 778
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d8564e48a277d60800000000000000
+      internalID: 7887820022618623334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 764
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7f9f8612f4f5080800000000000000
+      internalID: -9196544909153536085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 778
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1539d3b2cd58a1d30800000000000000
+      internalID: 4402978766372836177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 730
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8abb7179d6d1400800000000000000
+      internalID: 296513646181984490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 757
+        width: 52
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28f8d44637407070800000000000000
+      internalID: 8102054028048398383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 701
+        width: 29
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936a7a038fec98fb0800000000000000
+      internalID: -4644953975292451271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 755
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0e783be96cac1c0800000000000000
+      internalID: -4482552094174748425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 698
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b969aa0943daeb0800000000000000
+      internalID: -4707048239590368464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 723
+        width: 56
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb3b159d8482e260800000000000000
+      internalID: 7125403304080391159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 744
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f936a19344d3290800000000000000
+      internalID: -7909090358546161861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 730
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d933d513ba54d470800000000000000
+      internalID: 8418453328674109910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 699
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4815b044a4e7f5cb0800000000000000
+      internalID: -4873037414357315196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 720
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8fc7bf18ca58eb0800000000000000
+      internalID: -4718175360330696475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 706
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3bc1cd81fcfd5d0800000000000000
+      internalID: -3035479918145391621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 719
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dadcc21accbc6fc0800000000000000
+      internalID: -3500215234288887088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 684
+        width: 56
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ca534ff85b44980800000000000000
+      internalID: -8555513762214990722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 706
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779ca81b47b9cbfd0800000000000000
+      internalID: -2324812382132844169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 638
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ac07c4029f48c60800000000000000
+      internalID: 7819648770138753554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 683
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e95baad8507948a0800000000000000
+      internalID: -6320397075109684762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 680
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f473518a74f7900800000000000000
+      internalID: 684344455619628929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 694
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fbf5218a7ed3770800000000000000
+      internalID: 8592278373141561142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 684
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7c07825c13b1170800000000000000
+      internalID: 8150162673513842633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 470
+        width: 56
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97161f49ad27a1c40800000000000000
+      internalID: 5483821779404284281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 624
+        width: 84
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deebac180cfdcf660800000000000000
+      internalID: 7421052303903997677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 597
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2a1449487358e60800000000000000
+      internalID: 7963832558637130450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 549
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3289078333496c70800000000000000
+      internalID: 8964770421845623355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 597
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebdf755934d36740800000000000000
+      internalID: 5144188542099905508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 425
+        width: 44
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3a9d7854205d990800000000000000
+      internalID: -7361975518212021251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 528
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcb1bf1e84590500800000000000000
+      internalID: 362914214373866710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 527
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30cca03bfde1d8b0800000000000000
+      internalID: -5129056837489082309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0aa898fa08b51300800000000000000
+      internalID: 222286113884645902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 362
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9ee816443917930800000000000000
+      internalID: 4139251454434011642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 412
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f53f37143cb4d160800000000000000
+      internalID: 7049466248656008697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 414
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8257878253e9b60800000000000000
+      internalID: 7754694056314480835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 371
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491ac1eb1e3654440800000000000000
+      internalID: 4919447989180473748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c801ec4fd7751b0800000000000000
+      internalID: -5667923115639796708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_55
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 303
+        width: 192
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192c9284a065b35b0800000000000000
+      internalID: -5387617927058308463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 305
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba07823cf2ec34b0800000000000000
+      internalID: -5459239075472536898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_57
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 291
+        width: 56
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a026960ebe38e87f0800000000000000
+      internalID: -608403850542882294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_58
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 291
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f754db60e95b9e0800000000000000
+      internalID: -1606203940305272940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_59
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 259
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e07c4f171ec4fd60800000000000000
+      internalID: 7923184243156218083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_60
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 245
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622e4c87d82b94490800000000000000
+      internalID: -7761476162110037466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_61
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 233
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8de3cbc0bcc85030800000000000000
+      internalID: 3483759371476004237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_62
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 247
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fde18561d7383d70800000000000000
+      internalID: 9023023225927495156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_63
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 219
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea9a4dcc44c91670800000000000000
+      internalID: 8510048805034040040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_64
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 208
+        width: 57
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5483042403c63b60800000000000000
+      internalID: 7725576633352160347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_65
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 121
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec5f6c1f2cd48b10800000000000000
+      internalID: 1982951830848494826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_66
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 188
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0afa16a6adab520800000000000000
+      internalID: 2718725475511804095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_67
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 132
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efdd6b4ba947ea80800000000000000
+      internalID: -8437694376801607712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_68
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 158
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab01e717c434abd0800000000000000
+      internalID: -2619911053519025239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 93
+        width: 57
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a03862a533f80730800000000000000
+      internalID: 3965686883583275173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_70
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 105
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51c1bcd782b91d70800000000000000
+      internalID: 9014432425751724382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_71
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 101
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2687900f7d19b100800000000000000
+      internalID: 124162896037381678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_72
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 85
+        width: 108
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e274a149bf07900800000000000000
+      internalID: 680320157247549017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_73
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 73
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c93ce7e626cdba0800000000000000
+      internalID: -6062862771634856901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_74
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 77
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e6be7704f936110800000000000000
+      internalID: 1253020220577771012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_75
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 22
+        width: 137
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fa85313eb11bba0800000000000000
+      internalID: -6075043760249983097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_76
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 23
+        width: 108
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef659817340ebbef0800000000000000
+      internalID: -91232787158706434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_77
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 67
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06434ba061488c10800000000000000
+      internalID: 2055965113340610063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: torres_sonic-removebg-preview_78
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 108
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2cff74f79045f90800000000000000
+      internalID: -6965932281361874219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      torres_sonic-removebg-preview_0: -8242491723177937465
+      torres_sonic-removebg-preview_1: -4152507173793717854
+      torres_sonic-removebg-preview_10: 6832399451089804438
+      torres_sonic-removebg-preview_11: 1246019577711466545
+      torres_sonic-removebg-preview_12: 2927256317107538421
+      torres_sonic-removebg-preview_13: -7102301645528502139
+      torres_sonic-removebg-preview_14: -2222190131475735493
+      torres_sonic-removebg-preview_15: -119278328210972164
+      torres_sonic-removebg-preview_16: -7797878170999056734
+      torres_sonic-removebg-preview_17: -1943872879214472953
+      torres_sonic-removebg-preview_18: -5001204455952641267
+      torres_sonic-removebg-preview_19: 7887820022618623334
+      torres_sonic-removebg-preview_2: -118813952686716259
+      torres_sonic-removebg-preview_20: -9196544909153536085
+      torres_sonic-removebg-preview_21: 4402978766372836177
+      torres_sonic-removebg-preview_22: 296513646181984490
+      torres_sonic-removebg-preview_23: 8102054028048398383
+      torres_sonic-removebg-preview_24: -4644953975292451271
+      torres_sonic-removebg-preview_25: -4482552094174748425
+      torres_sonic-removebg-preview_26: -4707048239590368464
+      torres_sonic-removebg-preview_27: 7125403304080391159
+      torres_sonic-removebg-preview_28: -7909090358546161861
+      torres_sonic-removebg-preview_29: 8418453328674109910
+      torres_sonic-removebg-preview_3: 5851398346262729238
+      torres_sonic-removebg-preview_30: -4873037414357315196
+      torres_sonic-removebg-preview_31: -4718175360330696475
+      torres_sonic-removebg-preview_32: -3035479918145391621
+      torres_sonic-removebg-preview_33: -3500215234288887088
+      torres_sonic-removebg-preview_34: -8555513762214990722
+      torres_sonic-removebg-preview_35: -2324812382132844169
+      torres_sonic-removebg-preview_36: 7819648770138753554
+      torres_sonic-removebg-preview_37: -6320397075109684762
+      torres_sonic-removebg-preview_38: 684344455619628929
+      torres_sonic-removebg-preview_39: 8592278373141561142
+      torres_sonic-removebg-preview_4: -7155451344050469316
+      torres_sonic-removebg-preview_40: 8150162673513842633
+      torres_sonic-removebg-preview_41: 5483821779404284281
+      torres_sonic-removebg-preview_42: 7421052303903997677
+      torres_sonic-removebg-preview_43: 7963832558637130450
+      torres_sonic-removebg-preview_44: 8964770421845623355
+      torres_sonic-removebg-preview_45: 5144188542099905508
+      torres_sonic-removebg-preview_46: -7361975518212021251
+      torres_sonic-removebg-preview_47: 362914214373866710
+      torres_sonic-removebg-preview_48: -5129056837489082309
+      torres_sonic-removebg-preview_49: 222286113884645902
+      torres_sonic-removebg-preview_5: -307227163355186302
+      torres_sonic-removebg-preview_50: 4139251454434011642
+      torres_sonic-removebg-preview_51: 7049466248656008697
+      torres_sonic-removebg-preview_52: 7754694056314480835
+      torres_sonic-removebg-preview_53: 4919447989180473748
+      torres_sonic-removebg-preview_54: -5667923115639796708
+      torres_sonic-removebg-preview_55: -5387617927058308463
+      torres_sonic-removebg-preview_56: -5459239075472536898
+      torres_sonic-removebg-preview_57: -608403850542882294
+      torres_sonic-removebg-preview_58: -1606203940305272940
+      torres_sonic-removebg-preview_59: 7923184243156218083
+      torres_sonic-removebg-preview_6: -7107715792153982488
+      torres_sonic-removebg-preview_60: -7761476162110037466
+      torres_sonic-removebg-preview_61: 3483759371476004237
+      torres_sonic-removebg-preview_62: 9023023225927495156
+      torres_sonic-removebg-preview_63: 8510048805034040040
+      torres_sonic-removebg-preview_64: 7725576633352160347
+      torres_sonic-removebg-preview_65: 1982951830848494826
+      torres_sonic-removebg-preview_66: 2718725475511804095
+      torres_sonic-removebg-preview_67: -8437694376801607712
+      torres_sonic-removebg-preview_68: -2619911053519025239
+      torres_sonic-removebg-preview_69: 3965686883583275173
+      torres_sonic-removebg-preview_7: -1055855216670843754
+      torres_sonic-removebg-preview_70: 9014432425751724382
+      torres_sonic-removebg-preview_71: 124162896037381678
+      torres_sonic-removebg-preview_72: 680320157247549017
+      torres_sonic-removebg-preview_73: -6062862771634856901
+      torres_sonic-removebg-preview_74: 1253020220577771012
+      torres_sonic-removebg-preview_75: -6075043760249983097
+      torres_sonic-removebg-preview_76: -91232787158706434
+      torres_sonic-removebg-preview_77: 2055965113340610063
+      torres_sonic-removebg-preview_78: -6965932281361874219
+      torres_sonic-removebg-preview_8: -3097747222499307704
+      torres_sonic-removebg-preview_9: 1560554223498653630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
